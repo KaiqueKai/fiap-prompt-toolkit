@@ -1,0 +1,196 @@
+tarefa,tecnica,input,resposta,acuracia,tokens_prompt,tokens_resposta,tokens_total,tempo_ms
+classificacao_sentimento,Zero-Shot,"O produto é bom, mas o frete a...",NEGATIVO,0.0,64,3,67,2485
+classificacao_sentimento,Few-Shot,"O produto é bom, mas o frete a...",NEGATIVO,0.0,96,3,99,6088
+classificacao_sentimento,Chain-of-Thought,"O produto é bom, mas o frete a...",NEGATIVO,0.0,100,3,103,4824
+classificacao_sentimento,Role-Prompting,"O produto é bom, mas o frete a...",NEGATIVO,0.0,82,3,85,7898
+classificacao_sentimento,Zero-Shot,"Amei tudo, maravilhoso!...",POSITIVO,1.0,62,2,64,4647
+classificacao_sentimento,Few-Shot,"Amei tudo, maravilhoso!...",POSITIVO,1.0,94,2,96,13493
+classificacao_sentimento,Chain-of-Thought,"Amei tudo, maravilhoso!...",POSITIVO,1.0,98,2,100,4889
+classificacao_sentimento,Role-Prompting,"Amei tudo, maravilhoso!...",POSITIVO,1.0,80,2,82,5844
+classificacao_sentimento,Zero-Shot,Parou de funcionar no primeiro...,NEGATIVO,1.0,60,3,63,4954
+classificacao_sentimento,Few-Shot,Parou de funcionar no primeiro...,NEGATIVO,1.0,92,3,95,7288
+classificacao_sentimento,Chain-of-Thought,Parou de funcionar no primeiro...,NEGATIVO,1.0,96,3,99,4380
+classificacao_sentimento,Role-Prompting,Parou de funcionar no primeiro...,NEGATIVO,1.0,78,3,81,8251
+classificacao_sentimento,Zero-Shot,"Preço justo, qualidade aceitáv...",MISTO,1.0,60,3,63,4657
+classificacao_sentimento,Few-Shot,"Preço justo, qualidade aceitáv...",POSITIVO,0.0,92,2,94,5084
+classificacao_sentimento,Chain-of-Thought,"Preço justo, qualidade aceitáv...",POSITIVO,0.0,96,2,98,4372
+classificacao_sentimento,Role-Prompting,"Preço justo, qualidade aceitáv...",MISTO,1.0,78,3,81,6618
+classificacao_sentimento,Zero-Shot,Suporte rápido e atencioso....,POSITIVO,1.0,59,2,61,4861
+classificacao_sentimento,Few-Shot,Suporte rápido e atencioso....,POSITIVO,1.0,91,2,93,5739
+classificacao_sentimento,Chain-of-Thought,Suporte rápido e atencioso....,POSITIVO,1.0,95,2,97,2434
+classificacao_sentimento,Role-Prompting,Suporte rápido e atencioso....,POSITIVO,1.0,77,2,79,2416
+extracao_dados,Zero-Shot,TV LG de R$3000 com risco na t...,"Aqui está a saída esperada no formato JSON:
+```
+{
+  ""produto"": ""TV LG"",
+  ""preco"": 3000,
+  ""defeito"": ""risco na tela""
+}
+```",0.6666666666666666,62,46,108,4760
+extracao_dados,Few-Shot,TV LG de R$3000 com risco na t...,"Aqui está o resultado esperado:
+
+```
+{
+  ""produto"": ""TV LG"",
+  ""preco"": ""R$3000"",
+  ""defeito"": ""risco na tela""
+}
+```",1.0,120,44,164,4550
+extracao_dados,Chain-of-Thought,TV LG de R$3000 com risco na t...,"Aqui está a saída esperada no formato JSON:
+```
+{
+  ""produto"": ""TV LG"",
+  ""preco"": 3000,
+  ""defeito"": ""risco na tela""
+}
+```",0.6666666666666666,95,46,141,4897
+extracao_dados,Role-Prompting,TV LG de R$3000 com risco na t...,"Um desafio interessante!
+
+Aqui está a saída esperada em JSON:
+```json
+{
+  ""produto"": ""TV LG"",
+  ""preco"": 3000,
+  ""defeito"": ""risco na tela""
+}
+```
+Para obter essa saída, eu utilizei minhas habilidades de engenheiro de dados NLP para extrair as informações relevantes dos dados de entrada.",0.6666666666666666,85,88,173,7108
+extracao_dados,Zero-Shot,Celular de R$1500 bateria estu...,"Aqui está a saída esperada no formato JSON:
+```
+{
+  ""produto"": ""Celular"",
+  ""preco"": 1500,
+  ""defeito"": ""Bateria estufada""
+}
+```",0.6666666666666666,62,47,109,4875
+extracao_dados,Few-Shot,Celular de R$1500 bateria estu...,"Baseando-se nos dados de entrada e no formato de saída esperado, posso extrair o produto, preço e defeito em JSON da seguinte forma:
+
+### SAÍDA ESPERADA ###
+{""produto"": ""Celular"", ""preco"": ""R$1500"", ""defeito"": ""bateria estufada""}
+
+Espero que isso atenda às suas expectativas!",1.0,120,83,203,6684
+extracao_dados,Chain-of-Thought,Celular de R$1500 bateria estu...,"Aqui está a saída esperada em JSON:
+```
+{
+  ""produto"": ""Celular"",
+  ""preco"": 1500,
+  ""defeito"": ""bateria estufada""
+}
+```",0.6666666666666666,95,46,141,4895
+extracao_dados,Role-Prompting,Celular de R$1500 bateria estu...,"Um desafio interessante!
+
+Aqui está a saída esperada em JSON:
+```json
+{
+  ""produto"": ""Celular"",
+  ""preco"": 1500,
+  ""defeito"": ""bateria estufada""
+}
+```
+Explicação:
+
+* O produto é o Celular, que é o objeto principal da entrada.
+* O preço é R$1500, que é a informação monetária fornecida.
+* O defeito é ""bateria estufada"", que é a característica negativa do produto.
+
+Espero que isso atenda às suas expectativas!",1.0,85,129,214,9402
+extracao_dados,Zero-Shot,Fone de R$200 sem som no esque...,"Aqui está a saída esperada no formato JSON:
+```
+{
+  ""produto"": ""Fone"",
+  ""preco"": 200,
+  ""defeito"": ""Sem som no esquerdo""
+}
+```",0.6666666666666666,62,47,109,4715
+extracao_dados,Few-Shot,Fone de R$200 sem som no esque...,"Aqui está o produto, preço e defeito em JSON:
+
+{""produto"": ""Fone"", ""preco"": ""R$200"", ""defeito"": ""sem som no esquerdo""}",1.0,120,42,162,4571
+extracao_dados,Chain-of-Thought,Fone de R$200 sem som no esque...,"Aqui está a saída esperada em JSON:
+```
+{
+  ""produto"": ""Fone"",
+  ""preco"": 200,
+  ""defeito"": ""Sem som no esquerdo""
+}
+```",0.6666666666666666,95,46,141,4499
+extracao_dados,Role-Prompting,Fone de R$200 sem som no esque...,"Um desafio interessante!
+
+Aqui está a saída esperada em JSON:
+```json
+{
+  ""produto"": ""Fone"",
+  ""preco"": 200,
+  ""defeito"": ""sem som no esquerdo""
+}
+```
+Para obter essa saída, eu usei minhas habilidades de engenheiro de dados NLP para analisar os dados de entrada e extrair as informações relevantes.",0.6666666666666666,85,93,178,6996
+extracao_dados,Zero-Shot,Mouse de R$100 com clique dupl...,"Aqui está a saída esperada no formato JSON:
+```
+{
+  ""produto"": ""Mouse"",
+  ""preco"": 100,
+  ""defeito"": ""Clique duplo""
+}
+```",0.6666666666666666,59,44,103,4376
+extracao_dados,Few-Shot,Mouse de R$100 com clique dupl...,"Baseado nos dados de entrada, posso extrair o produto, preço e defeito em JSON como segue:
+
+### SAÍDA ESPERADA ###
+{""produto"": ""Mouse"", ""preco"": ""R$100"", ""defeito"": ""clique duplo""}
+
+Note que o defeito é ""clique duplo"" porque o mouse tem essa característica.",1.0,117,77,194,6441
+extracao_dados,Chain-of-Thought,Mouse de R$100 com clique dupl...,"Aqui está a saída esperada no formato JSON:
+```
+{
+  ""produto"": ""Mouse"",
+  ""preco"": 100,
+  ""defeito"": ""clique duplo""
+}
+```",0.6666666666666666,92,44,136,4360
+extracao_dados,Role-Prompting,Mouse de R$100 com clique dupl...,"Um desafio interessante!
+
+Aqui está a saída esperada em JSON:
+```json
+{
+  ""produto"": ""Mouse"",
+  ""preco"": 100,
+  ""defeito"": ""clique duplo""
+}
+```
+Fácil como isso!",0.6666666666666666,82,57,139,5390
+extracao_dados,Zero-Shot,Teclado de R$250 faltou a tecl...,"Aqui está a saída esperada no formato JSON:
+```
+{
+  ""produto"": ""Teclado"",
+  ""preco"": 250,
+  ""defeito"": ""Faltou a tecla A""
+}
+```",0.6666666666666666,63,48,111,4590
+extracao_dados,Few-Shot,Teclado de R$250 faltou a tecl...,"Baseado nos dados de entrada, posso extrair o produto, preço e defeito em JSON da seguinte forma:
+
+### SAÍDA ESPERADA ###
+{
+""produto"": ""Teclado"",
+""preco"": ""R$250"",
+""defeito"": ""faltou a tecla A""
+}
+
+Espero que isso atenda às suas expectativas!",1.0,121,77,198,6477
+extracao_dados,Chain-of-Thought,Teclado de R$250 faltou a tecl...,"Aqui está a saída esperada no formato JSON:
+```
+{
+  ""produto"": ""Teclado"",
+  ""preco"": 250,
+  ""defeito"": ""Faltou a tecla A""
+}
+```",0.6666666666666666,96,48,144,4611
+extracao_dados,Role-Prompting,Teclado de R$250 faltou a tecl...,"Um desafio interessante!
+
+Aqui está o resultado em JSON:
+```json
+{
+  ""produto"": ""Teclado"",
+  ""preco"": 250,
+  ""defeito"": ""Faltou a tecla A""
+}
+```
+Espero que isso atenda às suas expectativas!",0.6666666666666666,86,65,151,5920

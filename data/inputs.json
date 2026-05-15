@@ -1,0 +1,16 @@
+{
+  "classificacao_sentimento": [
+    {"input": "O produto é bom, mas o frete atrasou.", "esperado": "MISTO"},
+    {"input": "Amei tudo, maravilhoso!", "esperado": "POSITIVO"},
+    {"input": "Parou de funcionar no primeiro dia.", "esperado": "NEGATIVO"},
+    {"input": "Preço justo, qualidade aceitável.", "esperado": "MISTO"},
+    {"input": "Suporte rápido e atencioso.", "esperado": "POSITIVO"}
+  ],
+  "extracao_dados": [
+    {"input": "TV LG de R$3000 com risco na tela", "esperado": {"produto": "TV LG", "preco": "R$3000", "defeito": "risco na tela"}},
+    {"input": "Celular de R$1500 bateria estufada", "esperado": {"produto": "Celular", "preco": "R$1500", "defeito": "bateria estufada"}},
+    {"input": "Fone de R$200 sem som no esquerdo", "esperado": {"produto": "Fone", "preco": "R$200", "defeito": "sem som no esquerdo"}},
+    {"input": "Mouse de R$100 com clique duplo", "esperado": {"produto": "Mouse", "preco": "R$100", "defeito": "clique duplo"}},
+    {"input": "Teclado de R$250 faltou a tecla A", "esperado": {"produto": "Teclado", "preco": "R$250", "defeito": "faltou a tecla A"}}
+  ]
+}

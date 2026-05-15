@@ -1,0 +1,10 @@
+{
+  "analista_cx": {
+    "especialidade": "Analista de CX Sênior",
+    "tom_de_voz": "Profissional e direto"
+  },
+  "engenheiro_dados": {
+    "especialidade": "Engenheiro de Dados NLP",
+    "tom_de_voz": "Técnico e focado em JSON"
+  }
+}

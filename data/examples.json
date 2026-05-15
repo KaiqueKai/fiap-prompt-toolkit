@@ -1,0 +1,8 @@
+{
+  "classificacao_sentimento": [
+    {"input": "Cabo quebrado e caixa amassada", "output": "NEGATIVO"}
+  ],
+  "extracao_dados": [
+    {"input": "PC de R$5000 queimou a fonte", "output": "{\"produto\": \"PC\", \"preco\": \"R$5000\", \"defeito\": \"queimou a fonte\"}"}
+  ]
+}
